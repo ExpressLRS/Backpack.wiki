@@ -18,10 +18,9 @@ Just like the ELRS receiver, a binding phrase can be used when flashing Backpack
 
 `-DMY_BINDING_PHRASE="default ExpressLRS binding phrase"`
 
-To enter Binding mode manually, power cycle the Backpack 3 times in a row.  Turning on and off only needs to be done within 30s, and not 2s like the ELRS receivers.  This provides enough time to power cycle your goggles and VRx module kindly.
+To enter Binding mode manually when a **binding phrase has not been defined**, power cycle the Backpack 3 times in a row.  Turning on and off only needs to be done within 30s, and not 2s like the ELRS receivers.  This provides enough time to power cycle your goggles and VRx module kindly.
 
 Using the button to enter and exit WiFi mode can also be used to power cycle the Backpack 3 times and enter Binding mode.
 
 ## Timeouts
-* When in Binding mode, if no bind packets have been received within 30s the VRx Backpack will switch to normal mode.
-* When in Normal mode, if no packets have been received within 120s the VRx Backpack will switch to WiFi mode.
+* When in Binding mode and no bind packets have been received within 120s, the VRx Backpack will switch to WiFi mode.  This provides a method of entering WiFi mode when a VRx Backpack is not bound and the button can not be used.
