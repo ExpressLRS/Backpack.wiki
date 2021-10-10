@@ -4,6 +4,7 @@ https://github.com/ExpressLRS/ExpressLRS-Hardware/tree/master/PCB/2400MHz/RX_Nan
 
 # BOM
 ## Essentials
+* RX Nano v1.1 PCB
 * ESP01F
 * 3.3V regulator
 * C1 1uF
