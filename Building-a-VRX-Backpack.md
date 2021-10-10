@@ -18,8 +18,8 @@
 2. Using the silkscreen on the back of the ESP01F, solder one of the GND wires from the reg to the top left GND pad on the ESP01F
 3. Solder the output from the reg to the 3V3 pad on the ESP01F
 4. Solder the rest of the silicon wires as per the diagram below:
-TODO add ESP01F diagram
-<img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/reg-on-esp.jpg" width="400">
+<img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/esp-wiring-diagram.jpg" width="800">
+<img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/reg-on-esp.jpg" width="800">
 
 5. Stick a peice of kapton tape over the sheild on the ESP01F, then heat shrink the reg to the ESP01F:
 <img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/kapton-tape.jpg" width="400">
