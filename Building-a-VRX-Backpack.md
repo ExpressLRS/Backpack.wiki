@@ -1,6 +1,6 @@
 # VRX-Backpack for Rapidfire
 
-BOM:
+## BOM:
 - 1x ESP01F https://www.aliexpress.com/item/32957577407.html
 - 1x AMS1117 3.3V Regulator https://www.aliexpress.com/item/32910803907.html
 - Silicon wire
@@ -8,6 +8,8 @@ BOM:
 - Kapton tape or electrical tape
 
 <img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/parts-needed.jpg" width="400">
+
+## Assembly
 
 1. Using the pinout for the AMS1117, solder 2x black silicon wires to GND pin, and 1x red silicon wires to each of the other pins
 <img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/AMS1117-pinout.png" width="400">
