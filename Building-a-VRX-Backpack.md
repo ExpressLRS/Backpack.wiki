@@ -7,7 +7,7 @@
 - Heat shrink
 - Kapton tape or electrical tape
 
-<img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/parts-needed.jpg" width="400">
+<img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/parts-needed.jpg" width="800">
 
 ## Assembly
 
