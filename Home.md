@@ -1,1 +1,21 @@
 Welcome to the Backpack wiki!
+
+# Building a VRx Backpack
+* [Bare bones ESP01f and regulator point to point](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack)
+* [Using an ELRS Nano PCB](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack-Nano-PCB)
+
+# Operation
+## LED
+* Solid = On and waiting to receive packets.
+* Rapid continuous flashing = WiFi has turned on.  Connect to the "ExpressLRS Backpack" access point and open http://10.0.0.1 in your browser.  From here firmware can be uploaded.
+* Double flash and pause = Binding mode.  Press the Bind button in your ELRS TX LUA script to bind the TX backpack to the VRx Backpack.
+
+## Button
+* Hold down during power up to force boot mode.  Firmware can now be flashed with a FTDI dongle.
+* Single press during Normal or Binding mode will restart the Backpack into WiFi mode.
+* Single press during WiFi mode will restart the Backpack into normal mode.
+
+## Binding
+To enter Binding mode, power cycle the Backpack 3 times in a row.  Turning on and off only needs to be done within 30s, and not 2s like the ELRS receivers.  This provides enough time to power cycle your goggles and VRx module kindly.
+
+Using the button to enter and exit WiFi mode can also be used to power cycle the Backpack 3 times and enter Binding mode.
