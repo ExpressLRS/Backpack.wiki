@@ -29,10 +29,10 @@
 7. Bridge the IO0 wire to GND as you power up your FTDI
 8. Under the `Rapidfire_Backpack` target in platformio, select Upload
 9. Once flashed, you can remove the wires from the following pads: TX, RX, IO0
-<img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/disconnecting-wires-post-flash.jpg" width="400">
+<img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/disconnecting-wires-post-flash.jpg" width="800">
 
 10. Solder 5V, GND, CLK, DATA and CS to the rapidfire pin header, as per the diagram below:
-TODO add rapidfire diagram
+<img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/rf-wiring0diagram.jpg" width="800">
 <img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/esp-on-rf.jpg" width="400">
 <img src="https://github.com/ExpressLRS/Backpack/blob/update-readme/img/up-top-of-rf.jpg" width="400">
 
