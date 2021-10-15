@@ -1,6 +1,7 @@
 # Building a VRx Backpack
 * [Bare bones ESP01f and regulator point to point](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack)
 * [Using an ELRS Nano PCB](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack-Nano-PCB)
+* [Pin Description](https://github.com/ExpressLRS/Backpack/wiki/Pin-Description)
 
 # Operation
 ## LED
