@@ -10,7 +10,7 @@
 1. Solder 4 silicon wires to the GND, 5V, TX and RX pads on the receiver
 <img src="https://github.com/ExpressLRS/Backpack/blob/add-images/img/ep1-install-rapidfire/EP1-wired.JPG" width="400">
 
-2. Add a small amount of solder to the BOOT pin on the receiver, then carefully add the 5th silicon wire. Take care that you don't bridge the BOOT pag to the GND pad next to it.
+2. Add a small amount of solder to the BOOT pin on the receiver, then carefully add the 5th silicon wire. Take care that you don't bridge the BOOT pad to the GND pad next to it.
 <img src="https://github.com/ExpressLRS/Backpack/blob/add-images/img/ep1-install-rapidfire/EP1-wired-boot0.JPG" width="400">
 
 3. Remove the rapidfire from the goggles, and split the 2 PCBs in half (remove the plastic standoff first)
