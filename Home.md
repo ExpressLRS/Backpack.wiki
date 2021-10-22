@@ -8,7 +8,25 @@ The VRX-Backpack can be used with the following video receiver modules:
 | TBS Fusion  | ❌  Not yet supported (check back soon)  |
 
 # Supported VRx-Backpack Targets
-The VRX-Backpack firmware can be flashed to the following hardware, then added to your VRX module:
+| Backpack Target | Compatibility | Tested?|
+| ---------------------- | ---------------- | ---------------- |
+| Happy Model EP1/EP2 | ✔️ Compatible | Yes |
+| BETAFPV Nano 2.4 | ✔️ Compatible | No |
+| Flywoo EL24E | ✔️ Compatible | No |
+| Flywoo EL24P | ✔️ Compatible | No |
+| Ghost ATTO | ❌ Not compatible | N/A |
+| HappyModel PP | ❌ Not compatible | N/A |
+| HGLRC 2400RX | ✔️ Compatible | No |
+| JHEMCU / HiYOUNGER EP24S | ✔️ Compatible | No |
+| JHEMCU / HiYOUNGER SP24S | ✔️ Compatible | No |
+| JHEMCU / HiYOUNGER RX24T | ❓ Unsure | No |
+| Matek R24-S | ✔️ Compatible | No |
+| Matek R24-D | ✔️ Compatible | No |
+| Namimno Flash (ESP) | ✔️ Compatible | No |
+| QuadKopters Nano | ✔️ Compatible | No |
+| SIYI FR Mini | ❌ Not compatible | N/A |
+
+# Wiring guides for adding the VRX-Backpack to your module:
 * [Using an off the shelf ExpressLRS receiver on Rapidfire](https://github.com/ExpressLRS/Backpack/wiki/Using-an-ESP-based-receiver)
 * [Using an off the shelf ExpressLRS receiver on RX5808 Module](https://github.com/ExpressLRS/Backpack/wiki/RX5808-Backpack-using-an-ELRS-receiver)
 * [Using a DIY ESP01f and regulator on Rapidfire](https://github.com/ExpressLRS/Backpack/wiki/DIY-ESP01F-VRX-Backpack-for-Rapidfire)
