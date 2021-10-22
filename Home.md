@@ -1,4 +1,5 @@
 # Supported VRX Modules
+The VRX-Backpack can be used with the following video receiver modules:
 | VRX Module    | Support |
 | ---------------------- | ---------------- |
 | ImmersionRC Rapidfire  | ✔️ Fully supported  |
@@ -7,6 +8,7 @@
 | TBS Fusion  | ❌  Not yet supported (check back soon)  |
 
 # Supported VRx-Backpack Targets
+The VRX-Backpack firmware can be flashed to the following hardware, then added to your VRX module:
 * [Bare bones ESP01f and regulator point to point](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack)
 * [Using an ELRS Nano PCB](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack-Nano-PCB)
 * [RX5808 Backpack using an ELRS receiver](https://github.com/ExpressLRS/Backpack/wiki/RX5808-Backpack-using-an-ELRS-receiver)
