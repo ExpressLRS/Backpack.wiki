@@ -1,10 +1,10 @@
 # Supported VRX Modules
 | VRX Module    | Support |
 | ---------------------- | ---------------- |
-| ImmersionRC Rapidfire  | Fully supported  |
-| Generic RX5808 Module  | Fully supported  |
-| FENIX Module  | Fully supported  |
-| TBS Fusion  | Not yet supported (check back soon)  |
+| ImmersionRC Rapidfire  | ✔️ Fully supported  |
+| Generic RX5808 Module  | ✔️ Fully supported  |
+| FENIX Module  | ✔️ Fully supported  |
+| TBS Fusion  | ❌  Not yet supported (check back soon)  |
 
 # Building a VRx Backpack
 * [Bare bones ESP01f and regulator point to point](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack)
