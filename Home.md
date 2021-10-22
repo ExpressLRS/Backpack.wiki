@@ -6,7 +6,7 @@
 | FENIX Module  | ✔️ Fully supported  |
 | TBS Fusion  | ❌  Not yet supported (check back soon)  |
 
-# Building a VRx Backpack
+# Supported VRx-Backpack Targets
 * [Bare bones ESP01f and regulator point to point](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack)
 * [Using an ELRS Nano PCB](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack-Nano-PCB)
 * [RX5808 Backpack using an ELRS receiver](https://github.com/ExpressLRS/Backpack/wiki/RX5808-Backpack-using-an-ELRS-receiver)
