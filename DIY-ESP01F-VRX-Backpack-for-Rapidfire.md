@@ -1,5 +1,3 @@
-# DIY ESP01F VRX-Backpack for Rapidfire
-
 ## BOM:
 - 1x ESP01F https://www.aliexpress.com/item/32957577407.html
 - 1x AMS1117 3.3V Regulator https://www.aliexpress.com/item/32910803907.html
