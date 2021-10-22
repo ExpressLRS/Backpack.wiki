@@ -9,6 +9,7 @@ The VRX-Backpack can be used with the following video receiver modules:
 
 # Supported VRx-Backpack Targets
 The VRX-Backpack firmware can be flashed to the following hardware, then added to your VRX module:
+* [Using an off the shelf ExpressLRS receiver](https://github.com/ExpressLRS/Backpack/wiki/Using-an-ESP-based-receiver)
 * [Bare bones ESP01f and regulator point to point](https://github.com/ExpressLRS/Backpack/wiki/DIY-ESP01F-VRX-Backpack-for-Rapidfire)
 * [Using an ELRS Nano PCB](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack-Nano-PCB)
 * [RX5808 Backpack using an ELRS receiver](https://github.com/ExpressLRS/Backpack/wiki/RX5808-Backpack-using-an-ELRS-receiver)
