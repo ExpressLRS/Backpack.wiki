@@ -18,8 +18,8 @@
 
 4. Solder the other end of the 5 wires to the rapidfire header using the pinout below:
 Where:
-* The BOOT pad on the receiver is CLK
-* The RX pad on the receiver is DATA
+* The RX pad on the receiver is CLK
+* The BOOT pad on the receiver is DATA
 * The TX pad on the receiver is CS
 <img src="https://github.com/ExpressLRS/Backpack/blob/add-images/img/rf-wiring0diagram.jpg" width="800">
 
