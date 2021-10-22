@@ -12,6 +12,9 @@ The VRX-Backpack firmware can be flashed to the following hardware, then added t
 * [Bare bones ESP01f and regulator point to point](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack)
 * [Using an ELRS Nano PCB](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack-Nano-PCB)
 * [RX5808 Backpack using an ELRS receiver](https://github.com/ExpressLRS/Backpack/wiki/RX5808-Backpack-using-an-ELRS-receiver)
+
+# Pin Mapping
+For more information on what each pin is being used for, see:
 * [Pin Description](https://github.com/ExpressLRS/Backpack/wiki/Pin-Description)
 
 # Operation
