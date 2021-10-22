@@ -11,6 +11,7 @@ The VRX-Backpack can be used with the following video receiver modules:
 | Backpack Target | Compatibility | Tested?|
 | ---------------------- | ---------------- | ---------------- |
 | Happy Model EP1/EP2 | ✔️ Compatible | Yes |
+| Happy Model ES900RX | ✔️ Compatible | Yes |
 | BETAFPV Nano 2.4 | ✔️ Compatible | No |
 | Flywoo EL24E | ✔️ Compatible | No |
 | Flywoo EL24P | ✔️ Compatible | No |
