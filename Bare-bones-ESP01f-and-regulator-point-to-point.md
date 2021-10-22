@@ -1,4 +1,4 @@
-# VRX-Backpack for Rapidfire
+# DIY ESP01F VRX-Backpack for Rapidfire
 
 ## BOM:
 - 1x ESP01F https://www.aliexpress.com/item/32957577407.html
