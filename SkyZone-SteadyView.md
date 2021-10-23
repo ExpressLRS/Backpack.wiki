@@ -17,3 +17,5 @@ Second 24 bits = freq (from table below)
 
 If you just send 0x000110
 Then it switches from Mix to Diversity and vice-versa
+
+The command/data from the goggles is first sent to the left bay, then the right bay.
