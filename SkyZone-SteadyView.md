@@ -27,8 +27,7 @@ It looks like the values are the RTC6715 commands to write Synthesiser Register 
 - 1 bit R/W set to 1 to write to Register A
 - 20 bits 0x0008 = Synthesizer A divisor = 8
 
-Sample Value for A1
-0x0540B1 in LSB order is
+Sample Value for channel A1 (5865MHz) 0x0540B1 in LSB order is
 - 4 bits address 1 = Register B
 - 1 bit R/W set to 1 to write to register B
 - 20 bits 0x2A05 = which fits the formula in the Richwave 6715 PDF datasheet
