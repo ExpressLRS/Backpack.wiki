@@ -32,6 +32,11 @@ Sample Value for channel A1 (5865MHz) 0x0540B1 in LSB order is
 - 1 bit R/W set to 1 to write to register B
 - 20 bits 0x2A05 = which fits the formula in the Richwave 6715 PDF datasheet
 
+# DSLogic capture
+[capture file](dslogic-steadyview.dsl)
+
+This is a capture switching from Mix to Diversity and back again while on channel F3
+
 ## Switch to Diversity
 0x000110, 500us delay, 0x000110 and channel
 
