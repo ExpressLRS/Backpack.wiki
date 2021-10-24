@@ -8,7 +8,7 @@ The TX-Backpack firmware binaries are distributed on the [Releases](https://gith
 
 ## Downloading the flashing tool
 If you already use VSCode and PlatformIO, you don't need this.
-If not, download the `ESP8266Flasher.exe` from the [Releases](https://github.com/ExpressLRS/Backpack/releases) page.
+If not, download the `ESP8266Flasher.exe` from nodemcu. [Win64 exe](https://github.com/nodemcu/nodemcu-flasher/tree/master/Win64/Release) or [Win32 exe](https://github.com/nodemcu/nodemcu-flasher/tree/master/Win32/Release) .
 
 ## Flashing
 1. Plug the TX module into the computer via USB
