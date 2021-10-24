@@ -10,11 +10,7 @@ https://github.com/ExpressLRS/Backpack/wiki/Supported-Hardware
 
 # OK, got all that... How do I wire them up?
 Wiring guides for adding the VRX-Backpack to your module:
-* [Using an off the shelf ExpressLRS receiver on Rapidfire](https://github.com/ExpressLRS/Backpack/wiki/Using-an-ESP-based-receiver)
-* [Using an off the shelf ExpressLRS receiver on RX5808 Module](https://github.com/ExpressLRS/Backpack/wiki/RX5808-Backpack-using-an-ELRS-receiver)
-* [Using a DIY ESP01f and regulator on Rapidfire](https://github.com/ExpressLRS/Backpack/wiki/DIY-ESP01F-VRX-Backpack-for-Rapidfire)
-* [Using a DIY ExpressLRS Nano RX PCB on Rapidfire](https://github.com/ExpressLRS/Backpack/wiki/Building-a-VRX-Backpack-Nano-PCB)
-
+https://github.com/ExpressLRS/Backpack/wiki/Wiring-Guides
 
 # Pin Mapping
 For more information on what each pin is being used for, see:
