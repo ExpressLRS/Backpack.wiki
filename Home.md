@@ -32,9 +32,13 @@ Just like the ELRS receiver, a binding phrase can be used when flashing Backpack
 
 `-DMY_BINDING_PHRASE="default ExpressLRS binding phrase"`
 
-To enter Binding mode manually when a **binding phrase has not been defined**, power cycle the Backpack 3 times in a row.  Turning on and off only needs to be done within 30s, and not 2s like the ELRS receivers.  This provides enough time to power cycle your goggles and VRx module kindly.
+To enter Binding mode manually when a **binding phrase has not been defined**, power cycle the VRx Backpack 3 times in a row.  Turning on and off only needs to be done within 30s, and not 2s like the ELRS receivers.  This provides enough time to power cycle your goggles and VRx module gracefully.
 
 Using the button to enter and exit WiFi mode can also be used to power cycle the Backpack 3 times and enter Binding mode.
+
+The LED will now double flash to indicate binding mode.  The Binding button in LUA can now be pressed.  LUA will tell the Tx Backpack to bind to you VRx Backpack.  The LED should now stop blinking and go solid.
+
+You are now bound and can use the VTx Administrator to send settings to the VTx and VRx.
 
 ## Timeouts
 * When in Binding mode and no bind packets have been received within 120s, the VRx Backpack will switch to WiFi mode.  This provides a method of entering WiFi mode when a VRx Backpack is not bound and the button can not be used.
