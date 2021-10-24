@@ -22,7 +22,7 @@ If not, download the `ESP8266Flasher.exe` from the [Releases](https://github.com
 5. Click the "Advanced" tab, set Baudrate to `921600`, set Flash size to `1MByte`, and set SPI Mode to `DOUT`
 <img src="https://github.com/ExpressLRS/Backpack/blob/master/img/node-flasher-advanced-tab.png" width="400">
 
-6. Click the "Operation" tab, select the COM port that the FTDI is connected to, then click "Flash"
+6. Click the "Operation" tab, select the COM port that the USB is connected to, then click "Flash"
 7. The flash should begin. If it doesn't, perform step 2 again (reset while holding GPOI0) and it should start.
 8. The "Log" tab will show realtime flashing status, wait till it finishes.
 9. Done! Move on to Binding
