@@ -1,11 +1,11 @@
-SPI 24-bit LSB first
+SPI 25-bit LSB first
 
 Pin 1 CLK
 Pin 2 MOSI (DAT)
 Pin 3 CS (active low)
 
-First 24 bits = 0x000110
-Second 24 bits = freq (from table below)
+First 25 bits = 0x000110
+Second 25 bits = freq (from table below)
 | BAND | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L | 4C151 | 4C391 | 4D1F1 | 4E031 | 4E291 | 4F0D1 | 4F331 | 50171 |
@@ -19,3 +19,16 @@ If you just send 0x000110
 Then it switches from Mix to Diversity and vice-versa
 
 The command/data from the goggles is first sent to the left bay, then the right bay.
+
+It looks like the values are the RTC6715 commands to write Synthesiser Register A and B.
+
+0x000110 in LSB order is
+- 4 bits address 0 = Register A
+- 1 bit R/W set to 1 to write to Register A
+- 20 bits 0x0008 = Synthesizer A divisor = 8
+
+Sample Value for A1
+0x0540B1 in LSB order is
+- 4 bits address 1 = Register B
+- 1 bit R/W set to 1 to write to register B
+- 20 bits 0x2A05 = which fits the formula in the Richwave 6715 PDF datasheet
