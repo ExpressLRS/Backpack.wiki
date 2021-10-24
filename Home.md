@@ -1,31 +1,12 @@
-# Supported VRX Modules
-The VRX-Backpack can be used with the following video receiver modules:
-| VRX Module    | Support |
-| ---------------------- | ---------------- |
-| ImmersionRC Rapidfire  | ✔️ Fully supported  |
-| Generic RX5808 Module  | ✔️ Fully supported  |
-| FENIX Module  | ✔️ Fully supported  |
-| TBS Fusion  | ❌  Not yet supported (check back soon)  |
+# What is a "TX Backpack"?
+Some of the ExpressLRS TX modules include an additional ESP8285 chip, which lets us communicate wirelessly with other ESP8285 enabled devices using a protocol called espnow. We call this chip the "TX-Backpack". The aim of the TX-Backpack is to allow wireless communication between ExpressLRS, and other FPV related devices for command and control, or for querying config.
 
-# Supported VRx-Backpack Targets
-| Backpack Target | Compatibility | Tested?|
-| ---------------------- | ---------------- | ---------------- |
-| Happy Model EP1/EP2 | ✔️ Compatible | Yes |
-| Happy Model ES900RX | ✔️ Compatible | Yes |
-| BETAFPV Nano 2.4 | ✔️ Compatible | No |
-| Flywoo EL24E | ✔️ Compatible | No |
-| Flywoo EL24P | ✔️ Compatible | No |
-| Ghost ATTO | ❌ Not compatible | N/A |
-| HappyModel PP | ❌ Not compatible | N/A |
-| HGLRC 2400RX | ✔️ Compatible | No |
-| JHEMCU / HiYOUNGER EP24S | ✔️ Compatible | No |
-| JHEMCU / HiYOUNGER SP24S | ✔️ Compatible | No |
-| JHEMCU / HiYOUNGER RX24T | ❓ Unsure | No |
-| Matek R24-S | ✔️ Compatible | No |
-| Matek R24-D | ✔️ Compatible | No |
-| Namimno Flash (ESP) | ✔️ Compatible | No |
-| QuadKopters Nano | ✔️ Compatible | No |
-| SIYI FR Mini | ❌ Not compatible | N/A |
+# Sounds interesting... What type of FPV devices can it talk to?
+A prime use case is your video receiver module (or VRX). Currently there aren't many VRX modules that have an ESP8285 built in to allow them to communicate with ExpressLRS, so in most cases you need to add your own. A small ESP based receiver can be "piggybacked" onto your VRX module, which allows ExpressLRS to control the band and channel that your goggles are set to. We call this device the "VRX-Backpack".
+
+# Supported Hardware
+Check the supported hardware page to make sure you have everything you need for the integration:
+https://github.com/ExpressLRS/Backpack/wiki/Supported-Hardware
 
 # Wiring guides for adding the VRX-Backpack to your module:
 * [Using an off the shelf ExpressLRS receiver on Rapidfire](https://github.com/ExpressLRS/Backpack/wiki/Using-an-ESP-based-receiver)
