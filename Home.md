@@ -8,7 +8,8 @@ A prime use case is your video receiver module (or VRX). Currently there aren't 
 Check the supported hardware page to make sure you have everything you need for the integration:
 https://github.com/ExpressLRS/Backpack/wiki/Supported-Hardware
 
-# Wiring guides for adding the VRX-Backpack to your module:
+# OK, got all that... How do I wire them up?
+Wiring guides for adding the VRX-Backpack to your module:
 * [Using an off the shelf ExpressLRS receiver on Rapidfire](https://github.com/ExpressLRS/Backpack/wiki/Using-an-ESP-based-receiver)
 * [Using an off the shelf ExpressLRS receiver on RX5808 Module](https://github.com/ExpressLRS/Backpack/wiki/RX5808-Backpack-using-an-ELRS-receiver)
 * [Using a DIY ESP01f and regulator on Rapidfire](https://github.com/ExpressLRS/Backpack/wiki/DIY-ESP01F-VRX-Backpack-for-Rapidfire)
