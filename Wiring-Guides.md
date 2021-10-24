@@ -12,5 +12,7 @@ Not quite supported yet, but stay tuned ;)
 # Skyzone module
 Not quite supported yet, but stay tuned ;)
 
-
+# Pin Mapping
+For more information on what each pin is being used for, see:
+* [Pin Description](https://github.com/ExpressLRS/Backpack/wiki/Pin-Description)
 
