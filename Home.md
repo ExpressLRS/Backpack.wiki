@@ -6,11 +6,15 @@ A prime use case is your video receiver module (or VRX). Currently there aren't 
 
 # I'm sold! What do I need to get this working?
 Check the supported hardware page to make sure you have everything you need for the integration:
-https://github.com/ExpressLRS/Backpack/wiki/Supported-Hardware
+[Supported Hardware](https://github.com/ExpressLRS/Backpack/wiki/Supported-Hardware)
 
 # OK, got all that... How do I wire them up?
 Wiring guides for adding the VRX-Backpack to your module:
-https://github.com/ExpressLRS/Backpack/wiki/Wiring-Guides
+[Wiring Guides](https://github.com/ExpressLRS/Backpack/wiki/Wiring-Guides)
+
+# Wiring done, now how do I flash firmware?
+Flashing guides for getting the firmware onto the VRX-Backpack and TX-Backpack:
+[Flashing Firmware](https://github.com/ExpressLRS/Backpack/wiki/Flashing-Firmware)
 
 # Operation
 ## LED
