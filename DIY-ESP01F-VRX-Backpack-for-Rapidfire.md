@@ -19,15 +19,15 @@
 <img src="https://github.com/ExpressLRS/Backpack/blob/master/img/esp-wiring-diagram.jpg" width="800">
 <img src="https://github.com/ExpressLRS/Backpack/blob/master/img/reg-on-esp.jpg" width="800">
 
-5. Stick a peice of kapton tape over the sheild on the ESP01F, then heat shrink the reg to the ESP01F:
+5. Connect TX, RX, GND, and 5V (the input pin on the reg) to a FTDI
+6. Bridge the IO0 wire to GND as you power up your FTDI
+7. Under the `Rapidfire_Backpack` target in platformio, select Upload
+8. Once flashed, you can remove the wires from the following pads: TX, RX, IO0
+<img src="https://github.com/ExpressLRS/Backpack/blob/master/img/disconnecting-wires-post-flash.jpg" width="800">
+
+9. Stick a peice of kapton tape over the sheild on the ESP01F, then heat shrink the reg to the ESP01F:
 <img src="https://github.com/ExpressLRS/Backpack/blob/master/img/kapton-tape.jpg" width="400">
 <img src="https://github.com/ExpressLRS/Backpack/blob/master/img/heat-shrink.jpg" width="400">
-
-6. Connect TX, RX, GND, and 5V (the input pin on the reg) to a FTDI
-7. Bridge the IO0 wire to GND as you power up your FTDI
-8. Under the `Rapidfire_Backpack` target in platformio, select Upload
-9. Once flashed, you can remove the wires from the following pads: TX, RX, IO0
-<img src="https://github.com/ExpressLRS/Backpack/blob/master/img/disconnecting-wires-post-flash.jpg" width="800">
 
 10. Solder 5V, GND, CLK, DATA and CS to the rapidfire pin header, as per the diagram below:
 <img src="https://github.com/ExpressLRS/Backpack/blob/master/img/rf-wiring0diagram.jpg" width="800">
