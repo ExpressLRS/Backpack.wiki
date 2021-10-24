@@ -31,3 +31,9 @@ Sample Value for channel A1 (5865MHz) 0x0540B1 in LSB order is
 - 4 bits address 1 = Register B
 - 1 bit R/W set to 1 to write to register B
 - 20 bits 0x2A05 = which fits the formula in the Richwave 6715 PDF datasheet
+
+## Switch to Diversity
+0x000110, 500us delay, 0x000110 and channel
+
+## Switch to Mix
+CLK high 100ms, CLK low 500ms, 0x000110, 500us delay, 0x000110 and channel
