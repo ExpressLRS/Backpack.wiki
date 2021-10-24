@@ -1,22 +1,22 @@
-# What is a "TX Backpack"?
+## What is a "TX Backpack"?
 Some of the ExpressLRS TX modules include an additional ESP8285 chip, which lets us communicate wirelessly with other ESP8285 enabled devices using a protocol called espnow. We call this chip the "TX-Backpack". The aim of the TX-Backpack is to allow wireless communication between ExpressLRS, and other FPV related devices for command and control, or for querying config.
 
-# Sounds interesting... What type of FPV devices can it talk to?
+## Sounds interesting... What type of FPV devices can it talk to?
 A prime use case is your video receiver module (or VRX). Currently there aren't many VRX modules that have an ESP8285 built in to allow them to communicate with ExpressLRS, so in most cases you need to add your own. A small ESP based receiver can be "piggybacked" onto your VRX module, which allows ExpressLRS to control the band and channel that your goggles are set to. We call this device the "VRX-Backpack".
 
-# I'm sold! What do I need to get this working?
+## I'm sold! What do I need to get this working?
 Check the supported hardware page to make sure you have everything you need for the integration:
 [Supported Hardware](https://github.com/ExpressLRS/Backpack/wiki/Supported-Hardware)
 
-# OK, got all that... How do I wire them up?
+## OK, got all that... How do I wire them up?
 Wiring guides for adding the VRX-Backpack to your module:
 [Wiring Guides](https://github.com/ExpressLRS/Backpack/wiki/Wiring-Guides)
 
-# Wiring done, now how do I flash firmware?
+## Wiring done, now how do I flash firmware?
 Flashing guides for getting the firmware onto the VRX-Backpack and TX-Backpack:
 [Flashing Firmware](https://github.com/ExpressLRS/Backpack/wiki/Flashing-Firmware)
 
-# Operation
+## Operation
 ## LED
 * Solid = On and waiting to receive packets.
 * Rapid continuous flashing = WiFi has turned on.  Connect to the "ExpressLRS Backpack" access point and open [http://10.0.0.1](http://10.0.0.1) in your browser.  From here firmware can be uploaded.
