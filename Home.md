@@ -4,7 +4,7 @@ Some of the ExpressLRS TX modules include an additional ESP8285 chip, which lets
 # Sounds interesting... What type of FPV devices can it talk to?
 A prime use case is your video receiver module (or VRX). Currently there aren't many VRX modules that have an ESP8285 built in to allow them to communicate with ExpressLRS, so in most cases you need to add your own. A small ESP based receiver can be "piggybacked" onto your VRX module, which allows ExpressLRS to control the band and channel that your goggles are set to. We call this device the "VRX-Backpack".
 
-# Supported Hardware
+# I'm sold! What do I need to get this working?
 Check the supported hardware page to make sure you have everything you need for the integration:
 https://github.com/ExpressLRS/Backpack/wiki/Supported-Hardware
 
