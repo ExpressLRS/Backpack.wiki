@@ -12,10 +12,6 @@ https://github.com/ExpressLRS/Backpack/wiki/Supported-Hardware
 Wiring guides for adding the VRX-Backpack to your module:
 https://github.com/ExpressLRS/Backpack/wiki/Wiring-Guides
 
-# Pin Mapping
-For more information on what each pin is being used for, see:
-* [Pin Description](https://github.com/ExpressLRS/Backpack/wiki/Pin-Description)
-
 # Operation
 ## LED
 * Solid = On and waiting to receive packets.
