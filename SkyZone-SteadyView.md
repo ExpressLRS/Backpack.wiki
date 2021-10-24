@@ -36,4 +36,4 @@ Sample Value for channel A1 (5865MHz) 0x0540B1 in LSB order is
 0x000110, 500us delay, 0x000110 and channel
 
 ## Switch to Mix
-CLK high 100ms, CLK low 500ms, 0x000110, 500us delay, 0x000110 and channel
+While CS is HIGH, CLK high 100ms, CLK low 500ms, (CS LOW) 0x000110, 500us delay (CS HIGH), (CS LOW) 0x000110 and channel
