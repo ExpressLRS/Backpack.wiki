@@ -5,7 +5,7 @@ In order to use the backpack integration in ExpressLRS, you'll need some support
 The VRX-Backpack can be used with the following video receiver modules:
 | VRX Module    | Support |
 | ---------------------- | ---------------- |
-| ImmersionRC Rapidfire  | ✔️ Fully supported  |
+| ImmersionRC Rapidfire  | ✔️ Fully supported (Versions 1.2.5 of the rapidFIRE firmware and later)  |
 | Generic RX5808 Module  | ✔️ Fully supported  |
 | FENIX Module  | ✔️ Fully supported  |
 | TBS Fusion  | ❌  Not yet supported (check back soon)  |
