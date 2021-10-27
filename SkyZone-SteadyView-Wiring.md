@@ -1,5 +1,6 @@
 # Before you start
 Before wiring up the RX to your SteadyView module, flash the RX of your choice with the firmware.
+
 Change the setting in the goggles for the VRX type to "Thrid-Party", using the left jog wheel.
 
 # Wiring
