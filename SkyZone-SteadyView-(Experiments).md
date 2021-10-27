@@ -44,3 +44,6 @@ This capture is performing a band scan
 
 ## Switch to Mix
 While CS is HIGH, CLK high 100ms, CLK low 500ms, (CS LOW) 0x000110, 500us delay (CS HIGH), (CS LOW) 0x000110 and channel
+
+# Wiring
+![](https://github.com/ExpressLRS/Backpack/wiki/SteadyView.png)
