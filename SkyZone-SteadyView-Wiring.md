@@ -1,5 +1,6 @@
 # Before you start
 Before wiring up the RX to your SteadyView module, flash the RX of your choice with the firmware.
+Currently the firmware for SteadyView is in [Pull Request #19](https://github.com/ExpressLRS/Backpack/pull/19) 
 
 Change the setting in the goggles for the VRX type to "Thrid-Party", using the left jog wheel.
 
