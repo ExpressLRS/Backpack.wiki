@@ -17,4 +17,4 @@ Wiring up the SkyZone SteadyView is a fairly simple process. It is however a sem
 
 1. Once it's all wired up, insert the module back into the bay making sure the pins go into the module bay socket.
 2. Push the backpack RX into the space next to the module (there should be just enough room). ![](SkyZone-Assembled.jpg)
-3. Put the cover back on, with my RX it almost fits. ![](SkyZone-Lid-On.jpg
+3. Put the cover back on, with my RX it almost fits. ![](SkyZone-Lid-On.jpg)
