@@ -7,7 +7,7 @@ Change the setting in the goggles for the VRX type to "Thrid-Party", using the l
 
 Wiring up the SkyZone SteadyView is a fairly simple process. It is however a semi-destructive process.
 1. Either desolder and pull pins 1-3 from the SteadyView, or cut them off, you may be able to just pull Pin 1.
-2. Wire as is shown in the image below ![](SkyZone-Wiring.jpg)
+2. Wire as is shown in the image below ![](SkyZone-Wiring.jpg | width=50)
    - The blue wire is connected to the boot-pad (make sure not to bridge to ground) and to pin 1 (CLK) of the Module Bay connector.
    - The green wire is connected to the RX pad and to pin 2 (DATA) of the Module Bay connector.
    - The Yellow wire is connected to the TX pad and to pin 3 (CS) of the Module Bay connector.
