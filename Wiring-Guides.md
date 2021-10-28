@@ -10,7 +10,7 @@
 Not quite supported yet, but stay tuned ;)
 
 # Skyzone module
-Not quite supported yet, but stay tuned ;)
+* [Wiring up an off the shelf ExpressLRS receiver on a SteadyView Module](https://github.com/ExpressLRS/Backpack/wiki/SkyZone-SteadyView-Wiring)
 
 # Pin Mapping
 For more information on what each pin is being used for, see:
