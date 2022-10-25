@@ -12,7 +12,17 @@ Most(?) ELRS receivers need 5V to function. The Ghost pads on the FPV.Connect on
 
 The TX pad from the receiver needs to be connected to the rightmost pad on the FPV.Connect (RX), you may need to use a small length of wire to make the connection, the receiver shown below does not have it's TX pad on the rightmost pin. There is no need to connect the receivers RX pad, the goggles do not need to send data to the receiver for this to work.
 
-![Connections](https://user-images.githubusercontent.com/6485387/174592677-3a3fb0f6-2dc5-4b8f-aba5-ff4b1f0b2f69.jpg)
+## Antenna
+
+You can potentially use the on-board antenna of the FPV.Connect module for any 2.4 GHz receiver using a U.FL to U.FL cable, like the one that Orqa provides for the Ghost integration. It seems to not be connected to anything else on the board.
+
+## Wiring example 1 (@jonas-koeritz)
+
+![Wiring example 1 (@jonas-koeritz)](https://user-images.githubusercontent.com/6485387/174592677-3a3fb0f6-2dc5-4b8f-aba5-ff4b1f0b2f69.jpg)
+
+## Wiring of a Jumper RX (@JyeSmith)
+
+![Wiring of a Jumper RX (@JyeSmith)](https://user-images.githubusercontent.com/6485387/197726325-52c2162b-77db-42c0-a341-09d2ddb414a9.png)
 
 # 3. Setup Goggles
 
