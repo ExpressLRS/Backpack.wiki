@@ -7,7 +7,7 @@ The VRX-Backpack can be used with the following video receiver modules:
 | ---------------------- | ---------------- |
 | ImmersionRC Rapidfire  | ✔️ Fully supported (Versions 1.2.5 of the rapidFIRE firmware and later)  |
 | SkyZone SteadyView | ✔️ Fully supported  |
-| TBS Fusion  | ❌  Not yet supported (check back soon)  |
+| TBS Fusion  | ✔️ Fully supported  |
 | Generic RX5808 Module  | ✔️ Fully supported  |
 | FENIX Module  | ✔️ Fully supported  |
 
