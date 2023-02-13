@@ -47,7 +47,9 @@ The VRX-Backpack can be used with the following video receiver modules:
 | Happy Model ES915TX (STM32 version)  | ❌ Not compatible  |
 | FrSky R9 (all)  | ❌ Not compatible  |
 | Namimno Flash (STM32 version)  | ✔️ Fully supported |
+| Namimno Flash OLED (ESP version)  | ✔️ Fully supported |
 | Namimno Voyager (STM32 version)  | ✔️ Fully supported |
+| Namimno Voyager OLED (ESP version)  | ✔️ Fully supported |
 | HGLRC Hermes | ❌ Not compatible  |
 | BETAFPV 2.4 TX | ❌ Not compatible  |
 | BETAFPV 900 TX | ❌ Not compatible  |
