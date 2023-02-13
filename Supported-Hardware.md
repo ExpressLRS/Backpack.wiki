@@ -1,5 +1,7 @@
 In order to use the backpack integration in ExpressLRS, you'll need some supported hardware:
 
+Please refer to this page for the latest content: [expresslrs ... esp-backpack](https://www.expresslrs.org/hardware/backpack/esp-backpack/)
+
 # OK, which goggle modules work with it?
 ## Supported VRX Modules
 The VRX-Backpack can be used with the following video receiver modules:
